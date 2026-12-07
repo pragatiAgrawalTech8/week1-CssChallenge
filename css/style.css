@@ -1,0 +1,80 @@
+:root {
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --ink: #1c2230;
+    --muted: #5c6578;
+    --primary: #0f766e;
+    --primary-ink: #ffffff;
+    --line: #e1e4ea;
+    --radius: 12px;
+    font-family: system-ui, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 3px;
+}
+
+.page-header,
+.challenge {
+    width: min(1100px, 92%);
+    margin-inline: auto;
+}
+
+.page-header {
+    padding: 3rem 0 1rem;
+}
+
+.page-header h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin: 0 0 0.5rem;
+}
+
+.page-header p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.challenge {
+    padding: 2.5rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.challenge h2 {
+    font-size: 1.6rem;
+    margin: 0 0 1.5rem;
+}
+
+.page-footer {
+    width: min(1100px, 92%);
+    margin-inline: auto;
+    padding: 1.5rem 0;
+    color: var(--muted);
+}
+
+.page-footer p {
+    margin: 0;
+}
+#cursor{
+    height: 20px;
+    width:20px;
+    background-color: rgb(151, 151, 23);
+    border-radius: 50%;
+    position: fixed;
+}
