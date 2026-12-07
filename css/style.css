@@ -60,7 +60,37 @@ img {
     font-size: 1.6rem;
     margin: 0 0 1.5rem;
 }
+/*  flexbox */
+.flex-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 1.5rem;
+}
 
+.flex-card {
+    flex: 1 1 0;
+    padding: 1.6rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.flex-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+}
+
+.flex-card h3 {
+    margin: 0 0 0.5rem;
+    color: var(--primary);
+}
+
+.flex-card p {
+    margin: 0;
+    color: var(--muted);
+}
 .page-footer {
     width: min(1100px, 92%);
     margin-inline: auto;
@@ -74,7 +104,12 @@ img {
 #cursor{
     height: 20px;
     width:20px;
-    background-color: rgb(151, 151, 23);
+    background-color: gray;
     border-radius: 50%;
     position: fixed;
+}
+@media (max-width: 768px) {
+    .flex-row {
+        flex-direction: column;
+    }
 }
